@@ -1,0 +1,6 @@
+{
+  "name": "Baling Bola dalam Bakul Jawapan · Manfaat Percutian Keluarga",
+  "description": "Permainan interaktif motion gestures menggunakan Google MediaPipe untuk membantu murid menguasai kemahiran membaca SP 2.1.1 Bahasa Melayu Tahun 6.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
